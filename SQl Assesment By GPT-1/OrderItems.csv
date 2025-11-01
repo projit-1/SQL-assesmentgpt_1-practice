@@ -1,0 +1,6 @@
+itemid,orderid,productname,quantity,priceperunit
+1,101,Laptop,1,250
+2,102,Headphones,3,150
+3,103,Mouse,2,90
+4,104,Keyboard,3,100
+5,105,Monitor,2,350
